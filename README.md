@@ -6,9 +6,11 @@
   | [civeditor](https://github.com/cnordenb/civeditor) | Edit Age of Empires II: Definitive Edition civilisations and output a data mod | C | 32.3 |
   | [frcp-desktop](https://github.com/cnordenb/frcp-desktop) | Pseudo-random AoE2 civilisation draw for variety+randomness | C++ | 15.4 |
   | [frcp-monorepo](https://github.com/cnordenb/frcp-monorepo) | (ARCHIVED) Discontinued mono-repository of FRCP for all platforms | TypeScript, CSS, HTML | 8.9 |
+  | [työvuoroapuri](https://github.com/cnordenb/tyovuoroapuri) | Shift planner for cleaning firm using PostgreSQL database | TypeScript, SQL, CSS, HTML | 8.6 |
   | [civexplorer.net](https://github.com/cnordenb/civexplorer.net) | Explore AoE2DE civs by tech filter | JavaScript, CSS, HTML | 6.8 |
   | [frcp-mobile](https://github.com/cnordenb/frcp-mobile) | Fresh Random Civ Picker for Android | Kotlin | 6.6 |
   | [frcp.net](https://github.com/cnordenb/frcp.net) | Fresh Random Civ Picker in the web browser | JavaScript, CSS, HTML | 4.6 |
+  | [nordenbrink.fi](https://github.com/cnordenb/nordenbrink.fi) | Simple portfolio website with Matrix glyph rain as background | TypeScript, CSS, HTML | 4.3 |
   | [aoe2vils.net](https://github.com/cnordenb/aoe2vils.net) | Calculate villagers required in AoE2 for given continuous unit production | JavaScript, CSS, HTML | 3.7 |
   | [speech-to-text](https://github.com/cnordenb/speech-to-text) | Desktop app which takes audio file as input and outputs text | Rust | 1.2 |
   | [atlas-maker](https://github.com/cnordenb/atlas-maker) | Several same resolution png files to single webp atlas converter | C | 1.0 |
