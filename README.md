@@ -9,6 +9,7 @@
   | [työvuoroapuri](https://github.com/cnordenb/tyovuoroapuri) | Shift planner for cleaning firm using PostgreSQL database | TypeScript, SQL, CSS, HTML | 8.6 |
   | [civexplorer.net](https://github.com/cnordenb/civexplorer.net) | Explore AoE2DE civs by tech filter | JavaScript, CSS, HTML | 6.8 |
   | [frcp-mobile](https://github.com/cnordenb/frcp-mobile) | Fresh Random Civ Picker for Android | Kotlin | 6.6 |
+  | [aoe2-rec-parser](https://github.com/cnordenb/aoe2-rec-parser) | Parse metadata from one or multiple aoe2record files | Rust | 5.5 |
   | [frcp.net](https://github.com/cnordenb/frcp.net) | Fresh Random Civ Picker in the web browser | JavaScript, CSS, HTML | 4.6 |
   | [nordenbrink.fi](https://github.com/cnordenb/nordenbrink.fi) | Simple portfolio website with Matrix glyph rain as background | TypeScript, CSS, HTML | 4.3 |
   | [aoe2vils.net](https://github.com/cnordenb/aoe2vils.net) | Calculate villagers required in AoE2 for given continuous unit production | JavaScript, CSS, HTML | 3.7 |
